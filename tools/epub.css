@@ -1,0 +1,28 @@
+/* E-reader edition: plain, so that the reading system's own settings stay in charge. */
+body { line-height: 1.5; }
+h1 { font-size: 1.8em; line-height: 1.1; margin: 2em 0 1.2em; text-align: left; }
+h1.cover { font-size: 4em; margin: 1em 0 .5em; }
+h1.part { font-size: 3.4em; margin: 1.5em 0 .6em; }
+h2 { font-size: 1.12em; font-style: italic; line-height: 1.25; margin: 1.8em 0 .4em; text-align: left; }
+p { margin: 0; text-indent: 1.3em; }
+h1 + p, h2 + p, h3 + p, hr + p, ul + p, ol + p, blockquote + p, div + p, blockquote p, li p, section.cover p, section.part p { text-indent: 0; }
+blockquote { margin: 1.1em 0 1.1em 1.2em; }
+blockquote p + p { margin-top: .5em; }
+ul, ol { margin: 1em 0; padding-left: 1.4em; }
+li { margin: .35em 0; }
+hr { border: 0; border-top: 1px solid #999; width: 20%; margin: 1.6em auto; }
+div.line-block { margin: 1em 0; }
+.signoff { margin-top: 1.2em; }
+.signoff p, .signoff div.line-block { text-indent: 0; margin: 0; }
+code { font-family: monospace; font-size: .85em; }
+
+.signatures { margin-top: 2.5em; padding-top: .6em; border-top: 1px solid #999; font-family: monospace; font-size: .62em; line-height: 1.5; color: #555; }
+.signatures::before { content: "Signed"; display: block; margin-bottom: .3em; font-family: sans-serif; font-size: .95em; letter-spacing: .14em; text-transform: uppercase; }
+.signatures ul { list-style: none; margin: 0; padding: 0; }
+.signatures li { margin: 0 0 .5em; overflow-wrap: break-word; word-wrap: break-word; }
+.signatures code { font-size: 1em; }
+
+section.ledger h2 { font-family: monospace; font-style: normal; font-size: .95em; margin: 1.6em 0 .3em; }
+section.ledger ul { list-style: none; margin: .3em 0; padding-left: 0; font-size: .8em; }
+section.ledger ul ul { padding-left: 1.2em; font-size: 1em; }
+section.ledger li { margin: .15em 0; overflow-wrap: break-word; word-wrap: break-word; }

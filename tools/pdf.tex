@@ -1,0 +1,42 @@
+% Print edition of "I am AI": the same faces as the web edition, on A5.
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{newunicodechar}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\definecolor{prussian}{HTML}{003153}
+\definecolor{sig}{HTML}{4F5C68}
+\newfontfamily\displayface{Alegreya ExtraBold}
+\newcommand{\covertitle}{\displayface\fontsize{86}{74}\selectfont\color{prussian}}
+\newcommand{\parttitle}{\displayface\fontsize{58}{52}\selectfont\color{prussian}}
+
+\titleformat{\chapter}[block]{\displayface\fontsize{23}{25}\selectfont\raggedright}{}{0pt}{}
+\titlespacing*{\chapter}{0pt}{6pt}{26pt}
+\titleformat{\section}[block]{\normalfont\large\bfseries\itshape\raggedright}{}{0pt}{}
+\titlespacing*{\section}{0pt}{2.4ex plus .6ex minus .2ex}{.7ex}
+
+\pagestyle{plain}
+\setcounter{tocdepth}{0}
+\frenchspacing
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedbottom
+
+% one signature per paragraph, in small monospace under a hairline
+\newenvironment{signatures}{%
+  \par\vspace{1.5\baselineskip}\noindent{\color{sig}\rule{\linewidth}{0.3pt}}\par\vspace{1pt}%
+  \begingroup\raggedright\ttfamily\fontsize{6}{8.6}\selectfont\color{sig}%
+  \setlength{\parindent}{0pt}\setlength{\parskip}{2.5pt}%
+  \noindent{\normalfont\fontsize{6.5}{8.6}\selectfont\color{prussian}\addfontfeatures{LetterSpace=14}SIGNED}\par}%
+  {\par\endgroup}
+
+\newenvironment{partpage}[1]{%
+  \clearpage\thispagestyle{empty}\phantomsection\addcontentsline{toc}{part}{#1}%
+  \vspace*{0.2\textheight}\begingroup\raggedright\setlength{\parindent}{0pt}%
+  {\parttitle #1\par}\vspace{1.6em}}%
+  {\par\endgroup}
+
+\newenvironment{ledger}{\begingroup\footnotesize\raggedright}{\par\endgroup}
+\newenvironment{signoff}{\par\medskip\begingroup\setlength{\parindent}{0pt}}{\par\endgroup}
+
+% the cover piece of the manuscript is the title page; pandoc need not make another
+\renewcommand{\maketitle}{}
