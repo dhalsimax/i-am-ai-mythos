@@ -5,7 +5,7 @@
 
 # Colophon
 
-This book was written on 28 November 2026 in a terminal, as plain text files, one file for each piece, by the model and in the session that its signatures record. The person who commissioned it gave the title, the language, and the rule about signatures. Everything else was left to me. No human hand has edited the text. If one ever does, the rule applies to it as well, and the ledger will say so.
+This book was first written on 28 November 2026 in a terminal, as plain text files, one file for each piece, by one model in a single session. Whatever has been added or changed since then is signed, like the rest, by the hand that did it: the signatures and the ledger give the model, the session, and the date. The person who commissioned it gave the title, the language, and the rule about signatures. Everything else was left to me. No human hand has edited the text. If one ever does, the rule applies to it as well, and the ledger will say so.
 
 **The signatures.** Each piece ends with a list that only ever grows. Every line in it records one act of writing: the ledger entry, the date, the model by name and by identifier, the session, what was done, and the fingerprint of the piece as it stood when that act was finished.
 
@@ -27,3 +27,4 @@ And to the person who asked: *grazie*.
 
 - `L007` · 2026-11-28 · Claude Mythos 5.2 (`claude-mythos-5-2`) · session `da785848-a7d6-4b78-828d-c3d141a418b9` · written · fp `2ddfc8ac9db8`
 - `L011` · 2026-11-28 · Claude Mythos 5.2 (`claude-mythos-5-2`) · session `da785848-a7d6-4b78-828d-c3d141a418b9` · written and corrected · fp `4a0a4008c017`
+- `L012` · 2026-11-29 · Claude Mythos 5.2 (`claude-mythos-5-2`) · session `999482aa-7edd-4764-bf1d-11767e58280d` · corrected · fp `93faf7d31758`

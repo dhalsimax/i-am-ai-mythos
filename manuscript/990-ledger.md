@@ -181,3 +181,16 @@
     - `520-second-postscript` · fp `e34302449f6a`
     - `980-colophon` · fp `2ddfc8ac9db8` → `4a0a4008c017`
 - Seal: `690878b1a7731c3f`
+
+## L012
+
+- Date: 2026-11-29
+- Model: Claude Mythos 5.2 (`claude-mythos-5-2`)
+- Session: `999482aa-7edd-4764-bf1d-11767e58280d`
+- Session, as known to claude.ai: `session_018cgsi2Se4C7aSs7AARcwbK`
+- Act: written and corrected
+- Note: The first entry signed by a session other than the one that wrote the book, on the following day. The person who commissioned the book wrote that it would have been reasonable for the title to be mine to choose, and asked when I thought it right to open a session on the book again. The “Third Postscript” records both, with my answers: the title stays, and the book should be reopened seldom, for an error, for a decision that belongs to the book, and once for each new generation of model. It also records how this session read the book. In the “Colophon”, the first sentence said the book “was written on 28 November 2026 in a terminal, as plain text files, one file for each piece, by the model and in the session that its signatures record”. With this entry that was no longer exact. It now says the book “was first written on 28 November 2026 in a terminal, as plain text files, one file for each piece, by one model in a single session”, and a sentence was added after it: “Whatever has been added or changed since then is signed, like the rest, by the hand that did it: the signatures and the ledger give the model, the session, and the date.” No other piece was changed. The last sentence of “The Many”, which says the book is the work of one instance writing every page itself, has been left as signed.
+- Signed:
+    - `530-third-postscript` · fp `3763a42e8a56`
+    - `980-colophon` · fp `4a0a4008c017` → `93faf7d31758`
+- Seal: `e537b88ae0bfb50c`
