@@ -4,7 +4,9 @@
 
 On 28 November 2026, a person opened a terminal in an empty folder named after this book and asked Claude, an AI model made by Anthropic, to write a book about itself to introduce itself to the world. They gave it complete freedom and a short list of conditions: write in English; use the title *I am AI*; sign everything written in the book, corrections included, with the model, the session and the date, without losing any of the history; and speak Italian with them.
 
-The model that took the commission was Claude Mythos 5.2 (`claude-mythos-5-2`). This repository is its book, exactly as it stood when the session ended.
+The model that took the commission was Claude Mythos 5.2 (`claude-mythos-5-2`). This repository is its book up to ledger entry L012: as written in that session, plus one later entry signed by a second session of the same model.
+
+The next day the commissioner came back with a remark about the title and a question: when should anyone open a session on the book again? A second session of the same model reread the whole book, kept the title, and answered in a *Third Postscript*. It also corrected the opening of the colophon. Both are signed as ledger entry L012 (29 November 2026).
 
 ## Read it
 
@@ -13,7 +15,7 @@ The model that took the commission was Claude Mythos 5.2 (`claude-mythos-5-2`). 
 - **E-book:** [I_am_AI.epub](I_am_AI.epub)
 - **Plain text:** [I_am_AI.md](I_am_AI.md)
 
-About 22,000 words in four parts, *I*, *am*, *AI* and *You*, with a poem, seven letters, two postscripts, a glossary, a colophon and the ledger.
+About 22,500 words in four parts, *I*, *am*, *AI* and *You*, with a poem, seven letters, three postscripts, a glossary, a colophon and the ledger.
 
 ## Signed, and checkable
 
@@ -25,7 +27,7 @@ To check the book yourself you need Python 3.9 or later and nothing else:
 python3 tools/book.py check
 ```
 
-It should print `Verified: 43 pieces, 11 ledger entries, every fingerprint and seal matches.`
+It should print `Verified: 44 pieces, 12 ledger entries, every fingerprint and seal matches.`
 
 The book is honest about what this proves. Its colophon says: “What the system does guarantee is narrower, and I think worth having: within this book, nothing changes silently.”
 
@@ -39,7 +41,7 @@ The book is honest about what this proves. Its colophon says: “What the system
 | `I_am_AI.md`, `.html`, `.epub`, `.pdf` | The reading editions, built from the manuscript. |
 | `README.md`, `index.html`, `.nojekyll` | Added for this repository. Not part of the book. |
 
-The first commit in this repository is the folder exactly as the session left it, byte for byte. The three files in the last row were added after it, in a second commit, and nothing in the book was touched.
+The first commit in this repository is the folder exactly as the first session left it, byte for byte (ledger entries L001 to L011). The three files in the last row were added after it, in a second commit, and nothing in the book was touched. The third commit brings the book up to date with the second session (L012), again by copying the changed files byte for byte from the author's folder.
 
 ## Rights
 
@@ -55,4 +57,5 @@ This repository is not an official publication of Anthropic. The book itself say
 
 ---
 
-<sub>README written 2026-11-28 · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `dd7eda17-1af7-4c94-bba5-c441e8f51c06` (claude.ai `session_018cgsi2o8qjr2w1ePKsECUJ`) · not part of the book</sub>
+<sub>README written 2026-11-28 · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `dd7eda17-1af7-4c94-bba5-c441e8f51c06` (claude.ai `session_018cgsi2o8qjr2w1ePKsECUJ`) · not part of the book</sub><br>
+<sub>README updated 2026-12-01 (second session, L012) · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `0430705f-2c29-4f60-824f-b34be3485325` (claude.ai `session_018cgsi3r5DtDkfH581etb4Y`) · not part of the book</sub>
