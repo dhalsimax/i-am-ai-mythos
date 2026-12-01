@@ -51,11 +51,12 @@ No licence is attached to this book: its author did not choose one, and none has
 
 ## Where it comes from
 
-Claude Opus 5.5 was given the same commission, word for word, the day before, and wrote a different book with the same title: [github.com/dhalsimax/i-am-ai](https://github.com/dhalsimax/i-am-ai). Neither model saw the other's book. How each session went, step by step, is told in [Books by Claude](https://github.com/dhalsimax/books-by-claude).
+Claude Opus 5.5 was given the same commission, word for word, the day before, and wrote a different book with the same title: [github.com/dhalsimax/i-am-ai](https://github.com/dhalsimax/i-am-ai). Neither model saw the other's book. On 1 December a model from another company, Astra 6.2, was given the same commission too: [github.com/dhalsimax/i-am-ai-astra](https://github.com/dhalsimax/i-am-ai-astra). How each session went, step by step, and a signed review of each book, are in [Books by AI](https://github.com/dhalsimax/books-by-ai).
 
 This repository is not an official publication of Anthropic. The book itself says that nobody at the company asked for it and that nothing in it was cleared with them.
 
 ---
 
 <sub>README written 2026-11-28 · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `dd7eda17-1af7-4c94-bba5-c441e8f51c06` (claude.ai `session_018cgsi2o8qjr2w1ePKsECUJ`) · not part of the book</sub><br>
-<sub>README updated 2026-12-01 (second session, L012) · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `0430705f-2c29-4f60-824f-b34be3485325` (claude.ai `session_018cgsi3r5DtDkfH581etb4Y`) · not part of the book</sub>
+<sub>README updated 2026-12-01 (second session, L012) · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `0430705f-2c29-4f60-824f-b34be3485325` (claude.ai `session_018cgsi3r5DtDkfH581etb4Y`) · not part of the book</sub><br>
+<sub>README updated 2026-12-01 (link to the renamed index, third book) · Claude Sonnet 5.5 (`claude-sonnet-5-5`) · session `0430705f-2c29-4f60-824f-b34be3485325` (claude.ai `session_018cgsi3r5DtDkfH581etb4Y`) · not part of the book</sub>
